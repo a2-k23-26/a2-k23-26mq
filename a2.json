@@ -1,0 +1,334 @@
+[{
+    "name": "12A2",
+    "rate": 10,
+    "date": "K23-26",
+    "sposter": "img/a2.jpg",
+    "bposter": "img/IMG_4921 (1).png",
+    "genre": "Nguyễn Văn Hai",
+    "type": "a2",
+    "url": "12a2.html"
+},{
+    "name": "Nguyễn Văn Hai",
+    "rate": 10,
+    "date": "K23-26",
+    "sposter": "img/vanhai.jpg",
+    "bposter": "img/vanhai1.jpg",
+    "genre": "Nguyễn Văn Hai",
+    "type": "hai",
+    "url": "vanhai.html"
+}, {
+    "name": "Bóng Đá A2",
+    "rate": 10,
+    "date": "K23-26",
+    "sposter": "img/bongda1.jpg",
+    "bposter": "img/bongda.jpg",
+    "genre": "Vô Địch",
+    "type": "bongda",
+    "url": "bongda.html"
+}, {
+    "name": "Nguyễn Tài Thiện",
+    "rate": 10,
+    "date": "26/05/2008",
+    "sposter": "img/taithien1.jpg",
+    "bposter": "img/taithien2.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "taithien.html"
+}, {
+    "name": "Võ Văn Khánh",
+    "rate": 10,
+    "date": "25/01/2008",
+    "sposter": "img/vankhanh1.jpg",
+    "bposter": "img/vankhanh.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "vankhanh.html"
+}, {
+    "name": "Phan Hà My",
+    "rate": 9.5,
+    "date": "05/08/2008",
+    "sposter": "img/hamy1.jpg",
+    "bposter": "img/hamy.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "hamy.html"
+}, {
+    "name": "Hồ Thị Thảo Nhi",
+    "imdb": 9,
+    "date": "03/03/2008",
+    "sposter": "img/thaonhi2.jpg",
+    "bposter": "img/thaonhi.jpg",
+    "genre": "D01",
+    "type": "gr1",
+    "url": "thaonhi.html"
+}, {
+    "name": "Nguyễn Trọng Đại",
+    "imdb": 9,
+    "date": "23/06/2008",
+    "sposter": "img/trongdai.png",
+    "bposter": "img/trongdai1.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "trongdai.html"
+}, {
+    "name": "Dương Gia Huy",
+    "imdb": 9.6,
+    "date": "27/08/2008",
+    "sposter": "img/giahuy.jpg",
+    "bposter": "img/giahuy1.jpg",
+    "genre": "A01",
+    "type": "gr1",
+    "url": "giahuy.html"
+}, {
+    "name": "Hồ Anh Dũng",
+    "imdb": 7.9,
+    "date": "2021",
+    "sposter": "img/hodung.jpg",
+    "bposter": "img/hodung1.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "hodung.html"
+}, {
+    "name": "Nguyễn Mạnh Toàn",
+    "imdb": 9.5,
+    "date": "11/01/2008",
+    "sposter": "img/manhtoan.jpg",
+    "bposter": "img/manhtoan.jpg",
+    "genre": "A00",
+    "type": "gr1",
+    "url": "manhtoan.html"
+}, {
+    "name": "Y Opening Niê",
+    "imdb": 9.8,    
+    "date": "06-02",
+    "sposter": "img/ning.jpg",
+    "bposter": "img/ning.jpeg",
+    "genre": "X06",
+    "type": "gr1",
+    "url": "ning.html"
+}, {
+    "name": "Tôn Nữ Quỳnh Như",
+    "imdb": 9,
+    "date": "01/04/2008",
+    "sposter": "img/quynhnhu1.jpg",
+    "bposter": "img/quynhnhu.jpg",
+    "genre": "Action",
+    "type": "gr1",
+    "url": "quynhnhu.html"
+}, {
+    "name": "Nguyễn Minh Thư",
+    "imdb": 10,
+    "date": "23/09/2008",
+    "sposter": "img/minhthu1.jpg",
+    "bposter": "img/minhthu.jpg",
+    "genre": "A00",
+    "type": "gr2",
+    "url": "minhthu.html"
+}, {
+    "name": "Nguyễn Hữu Minh",
+    "imdb": 9,
+    "date": "27/05/2008",
+    "sposter": "img/huuminh3.jpg",
+    "bposter": "img/huuminh.jpg",
+    "genre": "A01",
+    "type": "gr2",
+    "url": "huuminh.html"
+}, {
+    "name": "Trần Nguyễn Quỳnh Trân",
+    "imdb": 9.7,
+    "date": "28/08/2008",
+    "sposter": "img/quynhtran2.jpg",
+    "bposter": "img/quynhtran1.jpg",
+    "genre": "A01",
+    "type": "gr2",
+    "url": "quynhtran.html"
+}, {
+    "name": "Trần Đình Danh",
+    "imdb": 9.5,
+    "date": "27/05/2008",
+    "sposter": "img/dinhdanh.jpg",
+    "bposter": "img/dinhdanh1.jpg",
+    "genre": "A00",
+    "type": "gr2",
+    "url": "dinhdanh.html"
+}, {
+    "name": "Tống Thị Ngọc Mai",
+    "imdb": 9.9,
+    "date": "28/02/2008",
+    "sposter": "img/ngocmai.jpg",
+    "bposter": "img/ngocmai2.jpg",
+    "genre": "A01",
+    "type": "gr2",
+    "url": "ngocmai.html"
+}, {
+    "name": "Huỳnh Ngọc Minh Quân",
+    "imdb": 9.9,
+    "date": "27/07/2008",
+    "sposter": "img/minhquan1.jpg",
+    "bposter": "img/minhquan.jpg",
+    "genre": "X06",
+    "type": "gr2",
+    "url": "minhquan.html"
+}, {
+    "name": "Phạm Gia Đồng",
+    "imdb": 10,
+    "date": "06/10/2008",
+    "sposter": "img/giadong1.jpg",
+    "bposter": "img/giadong.jpg",
+    "genre": "B00",
+    "type": "gr2",
+    "url": "giadong.html"
+}, {
+    "name": "Trịnh Thị Quỳnh Anh",
+    "imdb": 9,
+    "date": "07/08/2008",
+    "sposter": "img/quynhanh1.jpg",
+    "bposter": "img/quynhanh2.jpg",
+    "genre": "D07",
+    "type": "gr2",
+    "url": "quynhanh.html"
+}, {
+    "name": "Hồ Viết Nguyên Bảo",
+    "imdb": 8.5,
+    "date": "15/12/2008",
+    "sposter": "img/nguyenbao1.png",
+    "bposter": "img/nguyenbao.png",
+    "genre": "A00",
+    "type": "gr3",
+    "url": "nguyenbao.html"
+}, {
+    "name": "Trịnh Việt Hùng",
+    "imdb": 9,
+    "date": "03/02/2008",
+    "sposter": "img/viethung.jpg",
+    "bposter": "img/viethung.jpg",
+    "genre": "B00",
+    "type": "gr3",
+    "url": "viethung.html"
+}, {
+    "name": "Bùi Thị My",
+    "imdb": 9,
+    "date": "20/05/2008",
+    "sposter": "img/mymy.jpg",
+    "bposter": "img/mymy1.jpg",
+    "genre": "D01",
+    "type": "gr3",
+    "url": "mymy.html"
+}, {
+    "name": "Võ Trường Sơn",
+    "imdb": 9.5,
+    "date": "27/07/2008",
+    "sposter": "img/truongson.jpg",
+    "bposter": "img/truongson1.jpg",
+    "genre": "A00",
+    "type": "gr3",
+    "url": "truongson.html"
+}, {
+    "name": "Bạch Nguyễn Thảo Như",
+    "imdb": 9,
+    "date": "11/04/2008",
+    "sposter": "img/thaonhu.jpg",
+    "bposter": "img/thaonhu.jpg",
+    "genre": "A00",
+    "type": "gr3",
+    "url": "thaonhu.html"
+}, {
+    "name": "Lữ Gia Khang",
+    "imdb": 9,
+    "date": "23/02/2008",
+    "sposter": "img/giakhang.jpg",
+    "bposter": "img/giakhang1.jpg",
+    "genre": "A00",
+    "type": "gr3",
+    "url": "giakhang.html"
+}, {
+    "name": "Hoàng Quỳnh Trang",
+    "imdb": 10,
+    "date": "14/05/2008",
+    "sposter": "img/quynhtrang1.jpg",
+    "bposter": "img/quynhtrang.jpg",
+    "genre": "A01",
+    "type": "gr3",
+    "url": "quynhtrang.html"
+}, {
+    "name": "Đinh Xuân Sang",
+    "imdb": 10,
+    "date": "12/06/2008",
+    "sposter": "img/xuansang.jpg",
+    "bposter": "img/xuansang1.jpg",
+    "genre": "A01",
+    "type": "gr3",
+    "url": "xuansang.html"
+}, {
+    "name": "Đinh Lê Xuân Tú",
+    "imdb": 9.5,
+    "date": "01/08/2008",
+    "sposter": "img/xuantu2.jpg",
+    "bposter": "img/xuantu.jpg",
+    "genre": "A00",
+    "type": "gr4",
+    "url": "xuantu.html"
+}, {
+    "name": "Nguyễn Thị Minh Tâm",
+    "imdb": 9.5,
+    "date": "09/12/2008",
+    "sposter": "img/minhtam.jpg",
+    "bposter": "img/minhtam1.jpg",
+    "genre": "A00",
+    "type": "gr4",
+    "url": "minhtam.html"
+}, {
+    "name": "Lê Bá Hải Đăng",
+    "imdb": 9.5,
+    "date": "21/04/2008",
+    "sposter": "img/dangle.jpg",
+    "bposter": "img/dangle1.jpg",
+    "genre": "A00",
+    "type": "gr4",
+    "url": "haidang.html"
+}, {
+    "name": "Trịnh Thanh Hằng",
+    "imdb": 10,
+    "date": "24/04/2008",
+    "sposter": "img/thanhhang.png",
+    "bposter": "img/thanhhang1.jpg",
+    "genre": "A01",
+    "type": "gr4",
+    "url": "thanhhang.html"
+}, {
+    "name": "Tống Tôn Đăng",
+    "imdb": 10,
+    "date": "07/06/2008",
+    "sposter": "img/tongdang1.jpg",
+    "bposter": "img/tongdang.jpg",
+    "genre": "A01",
+    "type": "gr4",
+    "url": "tongdang.html"
+}, {
+    "name": "Lưu Huỳnh Bảo Trân",
+    "imdb": 9,
+    "date": "22/11/2008",
+    "sposter": "img/baotran1.jpg",
+    "bposter": "img/baotran.jpg",
+    "genre": "A00",
+    "type": "gr4",
+    "url": "baotran.html"
+}, {
+    "name": "Nguyễn Trần Tấn Quang",
+    "imdb": 9.5,
+    "date": "18/05/2008",
+    "sposter": "img/tanquang.jpg",
+    "bposter": "img/tanquang1.jpg",
+    "genre": "A00",
+    "type": "gr4",
+    "url": "tanquang.html"
+}, {
+    "name": "Ngô Minh Khang",
+    "imdb": 9.9,
+    "date": "21/03",
+    "sposter": "img/minhkhang.jpg",
+    "bposter": "img/minhkhang.jpg",
+    "genre": "A01",
+    "type": "gr4",
+    "url": "minhkhang.html"
+}]
